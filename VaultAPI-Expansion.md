@@ -1,0 +1,1 @@
+It just works lol. Don't use the vault baltop placeholders tho, tends to request a lot of accounts from remote, which is not bad, but is not as optimized as it could be.  

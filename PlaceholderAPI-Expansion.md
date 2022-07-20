@@ -1,4 +1,4 @@
 Placeholders:
-* Account status pretty: `%crowned_bank_status_[currency]%`
-* Account status value:  `%crowned_bank_status_[currency]_value%`
+* Account status pretty: `%crownedbank_status_[currency]%`
+* Account status value:  `%crownedbank_status_[currency]_value%`
 
